@@ -1,0 +1,189 @@
+id: 268db449-b56f-4698-a690-8d4385ec269b
+name: "Reliantiq-infra"
+type: dashboard
+content:
+  annotations: []
+  importedWithCode: false
+  settings:
+    defaultTimeframe:
+      enabled: true
+      value:
+        from: now()-2h
+        to: now()
+  layouts:
+    "1":
+      x: 0
+      "y": 0
+      w: 24
+      h: 3
+    "2":
+      x: 0
+      "y": 3
+      w: 8
+      h: 4
+    "3":
+      x: 8
+      "y": 3
+      w: 8
+      h: 4
+    "4":
+      x: 16
+      "y": 3
+      w: 8
+      h: 4
+    "5":
+      x: 0
+      "y": 7
+      w: 24
+      h: 6
+    "6":
+      x: 0
+      "y": 13
+      w: 12
+      h: 7
+    "7":
+      x: 12
+      "y": 13
+      w: 12
+      h: 7
+    "8":
+      x: 0
+      "y": 20
+      w: 24
+      h: 7
+  tiles:
+    "1":
+      title: ""
+      type: markdown
+      content: "## Reliantiq-infra\nCPU utilization, memory utilization, and NIC packets dropped."
+    "2":
+      title: "CPU utilization"
+      type: data
+      query: |
+        timeseries cpu = avg(dt.host.cpu.usage), from:now()-2h
+        | fieldsAdd cpu = arrayAvg(cpu)
+        | summarize cpu = avg(cpu)
+      visualization: singleValue
+      visualizationSettings:
+        autoSelectVisualization: false
+        singleValue:
+          showLabel: true
+          label: "CPU utilization %"
+          recordField: cpu
+      davis:
+        enabled: false
+        davisVisualization:
+          isAvailable: true
+    "3":
+      title: "Memory utilization"
+      type: data
+      query: |
+        timeseries mem = avg(dt.host.memory.usage), from:now()-2h
+        | fieldsAdd mem = arrayAvg(mem)
+        | summarize mem = avg(mem)
+      visualization: singleValue
+      visualizationSettings:
+        autoSelectVisualization: false
+        singleValue:
+          showLabel: true
+          label: "Memory utilization %"
+          recordField: mem
+      davis:
+        enabled: false
+        davisVisualization:
+          isAvailable: true
+    "4":
+      title: "NIC packets dropped"
+      type: data
+      query: |
+        timeseries { drop_rx = sum(dt.host.net.nic.packets.dropped_rx), drop_tx = sum(dt.host.net.nic.packets.dropped_tx) }, from:now()-2h
+        | fieldsAdd dropped = arraySum(drop_rx) + arraySum(drop_tx)
+        | summarize dropped = sum(dropped)
+      visualization: singleValue
+      visualizationSettings:
+        autoSelectVisualization: false
+        singleValue:
+          showLabel: true
+          label: "NIC packets dropped"
+          recordField: dropped
+      davis:
+        enabled: false
+        davisVisualization:
+          isAvailable: true
+    "5":
+      title: "Host summary"
+      type: data
+      query: |
+        timeseries { cpu = avg(dt.host.cpu.usage), mem = avg(dt.host.memory.usage), drop_rx = sum(dt.host.net.nic.packets.dropped_rx), drop_tx = sum(dt.host.net.nic.packets.dropped_tx) }, by:{dt.smartscape.host}, from:now()-2h
+        | fieldsAdd hostName = getNodeName(dt.smartscape.host), cpu = arrayAvg(cpu), mem = arrayAvg(mem), dropped = arraySum(drop_rx) + arraySum(drop_tx)
+        | fields hostName, cpu, mem, dropped
+        | sort cpu desc
+      visualization: table
+      visualizationSettings:
+        autoSelectVisualization: false
+        table:
+          linewrapEnabled: true
+      davis:
+        enabled: false
+        davisVisualization:
+          isAvailable: true
+    "6":
+      title: "CPU utilization (dt.host.cpu.usage)"
+      type: data
+      query: |
+        timeseries cpu = avg(dt.host.cpu.usage), by:{dt.smartscape.host}, from:now()-2h
+        | fieldsAdd hostName = getNodeName(dt.smartscape.host)
+      visualization: lineChart
+      visualizationSettings:
+        autoSelectVisualization: false
+        chartSettings:
+          legend:
+            position: bottom
+            showLegend: true
+        axes:
+          yAxis:
+            label: "CPU utilization %"
+      davis:
+        enabled: false
+        davisVisualization:
+          isAvailable: true
+    "7":
+      title: "Memory utilization (dt.host.memory.usage)"
+      type: data
+      query: |
+        timeseries mem = avg(dt.host.memory.usage), by:{dt.smartscape.host}, from:now()-2h
+        | fieldsAdd hostName = getNodeName(dt.smartscape.host)
+      visualization: lineChart
+      visualizationSettings:
+        autoSelectVisualization: false
+        chartSettings:
+          legend:
+            position: bottom
+            showLegend: true
+        axes:
+          yAxis:
+            label: "Memory utilization %"
+      davis:
+        enabled: false
+        davisVisualization:
+          isAvailable: true
+    "8":
+      title: "NIC packets dropped"
+      type: data
+      query: |
+        timeseries { drop_rx = sum(dt.host.net.nic.packets.dropped_rx), drop_tx = sum(dt.host.net.nic.packets.dropped_tx) }, by:{dt.smartscape.host}, from:now()-2h
+        | fieldsAdd hostName = getNodeName(dt.smartscape.host)
+      visualization: lineChart
+      visualizationSettings:
+        autoSelectVisualization: false
+        chartSettings:
+          legend:
+            position: bottom
+            showLegend: true
+        axes:
+          yAxis:
+            label: "Packets dropped"
+      davis:
+        enabled: false
+        davisVisualization:
+          isAvailable: true
