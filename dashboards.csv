@@ -1,0 +1,155 @@
+id,name,originAppId,owner,isPrivate
+dynatrace.synthetic.synthetic-web-availability-and-performance,Synthetic web availability and performance,dynatrace.synthetic,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.azure-redis,Azure Cache for Redis,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.AWS-overview-classic,Classic AWS overview,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.security.vulnerabilities.vulnerability-risk-exposure,Vulnerability risk exposure,dynatrace.security.vulnerabilities,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.gcp-cloud-functions,Google Cloud Functions,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.gcp-pubsub-topic,Google Cloud Pub/Sub Topic,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.security.operations.emerging-threat-intel-reports,Emerging threat intelligence reports,dynatrace.security.operations,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.gcp-overview,Google Cloud Overview,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.azure-datafactory-v2,Azure Data Factory V2,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.aws-elasticache,AWS ElastiCache,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.openpipeline.openpipeline-usage-overview,OpenPipeline usage overview,dynatrace.openpipeline,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.azure-blob-storage,Azure Blob Storage,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.davis.anomalydetection.custom-alerts-health-overview,Alert configuration health status,dynatrace.davis.anomalydetection,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.aws-api-gateway-v1-rest,AWS API Gateway REST,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.database.overview.database-overview,Databases overview,dynatrace.database.overview,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.experience.vitals.frontend-resource-analysis,Frontend resource analysis,dynatrace.experience.vitals,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.gcp-filestore,Google Cloud Filestore,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.gcp-gke-cluster,Google Kubernetes Engine Clusters,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.upgrade.readiness.migration-status,Check your upgrade readiness,dynatrace.upgrade.readiness,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.security.vulnerabilities.usage-application-security,Usage - Application Security,dynatrace.security.vulnerabilities,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.gcp-gce,Google Cloud GCE,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.distributedtracing.full-stack-atm-and-trace-capture,Adaptive Traffic Management and trace capture,dynatrace.distributedtracing,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.security.operations.vulnerability-findings,Vulnerability findings,dynatrace.security.operations,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.aws-lambda,AWS Lambda,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.security.operations.security-findings,Security findings,dynatrace.security.operations,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.azure-loadbalancers,Azure Load Balancer,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.gcp-bigquery,Google Cloud BigQuery,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.gcp-spanner,Google Cloud Spanner,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.security.operations.threat-exposure-analysis,Threat exposure analysis,dynatrace.security.operations,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.Azure-overview-classic,Classic Azure overview,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.experience.vitals.xhr-performance,XHR performance,dynatrace.experience.vitals,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.azure-cosmosdb-globaldocumentdb,Azure Cosmos DB for NoSQL,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.quickstart.trial-usage-overview,Free Trial Overview,dynatrace.quickstart,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.gcp-gke-pod,Google Kubernetes Engine Pods & Containers,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.azure-storage-accounts,Azure Storage Accounts,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.security.operations.track-remediation-vulnerability-scans,Track remediation with vulnerability scans,dynatrace.security.operations,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.azure-expressroute,Azure ExpressRoute Circuit,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.aws-sns,AWS SNS,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.aws-elb,AWS ELB,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.gcp-cloud-api,Google Cloud API,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.azure-virtual-machines,Azure Virtual Machines,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.database.overview.database-overview-classic,Databases overview (classic),dynatrace.database.overview,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.azure-vnet-gateway,Azure Virtual Network Gateway,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.aws-ec2,AWS EC2,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.security.operations.security-product-coverage,Security product coverage,dynatrace.security.operations,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.experience.vitals.mobile-troubleshooting,Mobile troubleshooting,dynatrace.experience.vitals,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.extensions.manager.extension-data-consumption,Extension data consumption,dynatrace.extensions.manager,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.infraops.Network-devices-performance-classic,Network devices (Classic),dynatrace.infraops,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.aws-dynamodb,AWS DynamoDB,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.fleet.management.zremote-diagnostic-overview,ZRemote Diagnostic Overview,dynatrace.fleet.management,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.azure-servicebus,Azure Service Bus Namespace,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.aws-eventbridge,AWS EventBridge,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.gcp-cloud-router,Google Cloud Router,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.aws-bedrock,AWS Bedrock,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.kubernetes.kubernetes-namespace-pods,Kubernetes namespace - pods,dynatrace.kubernetes,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.discovery.coverage.tool-consolidation,Tool consolidation,dynatrace.discovery.coverage,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.azure-openai,Azure OpenAI,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.aws-foundation,AWS Foundation Networking,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.gcp-appengine,Google Cloud App Engine,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.gcp-pubsub-subscription,Google Cloud Pub/Sub Subscription,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.infraops.Infrastructure-Observability-Classic,Infrastructure Observability Dashboard (Classic),dynatrace.infraops,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.security.operations.web-network-activity,Web network activity,dynatrace.security.operations,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.services.endpoint-cardinality,Endpoint Cardinality Dashboard,dynatrace.services,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.aws-health-events,AWS Health Events,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.security.operations.container-image-alert-reduction,Container image alert reduction,dynatrace.security.operations,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.aws-msk,AWS Managed Streaming for Apache Kafka,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.azure-managed-redis,Azure Managed Redis,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.azure-cosmosdb-mongodb,Azure Cosmos DB for MongoDB,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.azure-table-storage,Azure Table Storage,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.davis.copilot.ai-costs,Usage - Agentic AI,dynatrace.davis.copilot,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.security.operations.container-scan-events-coverage,Container scan events coverage,dynatrace.security.operations,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.azure-key-vault,Azure Key Vault,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.azure-app-service-plan,Azure App Service Plan,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.gcp-vertex-ai,Google Cloud Vertex AI,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.infraops.Network-devices-performance,Network devices,dynatrace.infraops,50436aec-8901-4282-ae81-690bd6509b18,false
+8db20fa8-9dda-4bce-bc80-26e5db1cb14a,Gen2-to-Gen3 Migration Lab - AI Enhanced,,ad3b6a62-d622-4788-aaad-3cbbbab56d30,true
+dynatrace.distributedtracing.usage-full-stack,Usage - Full-Stack,dynatrace.distributedtracing,50436aec-8901-4282-ae81-690bd6509b18,false
+905380e7-3a40-4e1f-9209-4f0506ae9fa0,Gen2-to-Gen3 Migration Lab - Modern,,ad3b6a62-d622-4788-aaad-3cbbbab56d30,true
+dynatrace.security.operations.sonarqube-posture-overview,SonarQube posture overview,dynatrace.security.operations,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.aws-overview,AWS Overview,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.quickstart.dig-deeper,Dig deeper,dynatrace.quickstart,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.azure-overview,Azure Overview,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.gcp-dataflow,Google Cloud Dataflow,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.gcp-apigee,Google Cloud Apigee,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.infraops.Network-performance,Network performance,dynatrace.infraops,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.kubernetes.kubernetes-usage,Usage - Kubernetes,dynatrace.kubernetes,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.services.messaging-destination,Messaging Destination Dashboard,dynatrace.services,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.davis.copilot.generative-ai-mcp-adoption,MCP adoption,dynatrace.davis.copilot,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.experience.vitals.page-performance-and-errors,Page performance & errors,dynatrace.experience.vitals,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.kubernetes.kubernetes-persistent-volumes,Kubernetes persistent volumes,dynatrace.kubernetes,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.gcp-datastore,Google Cloud Datastore,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.security.vulnerabilities.cisa-bod-26-04,CISA BOD 26-04 - Assessment,dynatrace.security.vulnerabilities,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.fleet.management.aws-firehose-self-monitoring,AWS Cloud Platform Monitoring - AWS Data Firehose Log Ingestion Self-Monitoring,dynatrace.fleet.management,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.gcp-vpc-network,Google Cloud VPC Network,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.logs.log-ingest-overview,Log ingest overview,dynatrace.logs,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.kubernetes.kubernetes-node-pods,Kubernetes node - pods,dynatrace.kubernetes,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.gcp-cloud-run,Google Cloud Cloud Run,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.azure-containerapps,Azure Container Apps,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.security.operations.sign-in-activity-monitoring,Sign-in activity monitoring,dynatrace.security.operations,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.services.service-health-overview,Service Health Overview,dynatrace.services,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.kubernetes.kubernetes-cluster,Kubernetes cluster,dynatrace.kubernetes,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.security.posturemanagement.security-posture-overview,Security Posture overview,dynatrace.security.posturemanagement,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.experience.vitals.mobile-app-start-health,Mobile app start health,dynatrace.experience.vitals,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.aws-rds,AWS RDS,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.cost.intelligence.estimated-costs-overview,Estimated Costs - Overview,dynatrace.cost.intelligence,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.azure-virtual-network,Azure Virtual Network,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.gcp-gke-node,Google Kubernetes Engine Nodes,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.azure-vmss,Azure Virtual Machine Scale Set,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.fleet.management.activegate-diagnostic-overview,ActiveGate Diagnostic Overview,dynatrace.fleet.management,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.distributedtracing.usage-traces,Usage - Traces,dynatrace.distributedtracing,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.azure-aks-cluster,Azure AKS Cluster,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.azure-dbforpostgresql-flexibleserver,Azure Database for PostgreSQL Flexible Server,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.aws-edge,AWS Edge Networking,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.azure-dbformysql-flexible-server,Azure Database for MySQL Flexible Server,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.azure-sql-database,Azure SQL Database,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.metrics.metrics-usage-overview,Usage - Metrics,dynatrace.metrics,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.site.reliability.guardian.release-monitoring,Release Monitoring,dynatrace.site.reliability.guardian,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.users.sessions.session-list-template,User sessions overview,dynatrace.users.sessions,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.distributedtracing.usage-cam,Usage - Container Application Monitoring,dynatrace.distributedtracing,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.azure-queue,Azure Queue,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.quickstart.usage-overview,Usage Overview,dynatrace.quickstart,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.gcp-dataproc,Google Cloud Dataproc,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.aws-api-gateway-v2-http-ws,AWS API Gateway HTTP and WebSocket,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.azure-apim,Azure API Management Service,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.aws-s3,AWS S3,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.security.operations.host-vulnerability-findings-reduction,Host vulnerability findings reduction,dynatrace.security.operations,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.infraops.Infrastructure-Observability,Infrastructure Observability Dashboard,dynatrace.infraops,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.azure-eventhub,Azure Event Hub,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.davis.copilot.generative-ai-adoption,Dynatrace Intelligence feature adoption,dynatrace.davis.copilot,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.azure-function-apps,Azure Functions,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.gcp-load-balancing,Google Cloud Load Balancing,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.synthetic.synthetic-nam-monitoring,Synthetic network availability monitoring,dynatrace.synthetic,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.azure-web-apps,Azure Web App,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.infraops.Data-center-overview,Data center overview,dynatrace.infraops,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.aws-efs,AWS EFS,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.logs.usage-logs,Usage - Logs,dynatrace.logs,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.infraops.Network-performance-classic,Network performance (Classic),dynatrace.infraops,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.experience.vitals.usage-real-user-monitoring,Usage - Real User Monitoring,dynatrace.experience.vitals,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.aws-eks,AWS EKS,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.gcp-cloud-storage,Google Cloud Storage,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.kubernetes.kubernetes-monitoring-statistics,Kubernetes monitoring statistics,dynatrace.kubernetes,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.azure-appgateway,Azure Application Gateway,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.aws-ecs,AWS ECS,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.aws-sqs,AWS SQS,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.gcp-cloud-sql,Google Cloud Cloud SQL,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.fleet.management.synthetic-engine-diagnostic-overview,Synthetic Engine Diagnostic Overview,dynatrace.fleet.management,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.infraops.Network-analytics,Network analytics,dynatrace.infraops,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.clouds.azure-file-service,Azure Files,dynatrace.clouds,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.security.operations.container-vulnerability-findings,Container vulnerability findings,dynatrace.security.operations,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.synthetic.usage-synthetic-monitoring,Usage - Synthetic Monitoring,dynatrace.synthetic,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.dashboards.getting-started,Getting started with Dashboards,dynatrace.dashboards,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.kubernetes.kubernetes-namespace-workloads,Kubernetes namespace - workloads,dynatrace.kubernetes,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.experience.vitals.digital-experience-retain-and-query-usage,Digital Experience retain and query usage,dynatrace.experience.vitals,50436aec-8901-4282-ae81-690bd6509b18,false
+dynatrace.security.operations.audit-logs,Audit logs,dynatrace.security.operations,50436aec-8901-4282-ae81-690bd6509b18,false
