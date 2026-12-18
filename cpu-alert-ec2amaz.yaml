@@ -1,0 +1,100 @@
+id: 9b2ed468-3804-428c-815a-de8ecd3db158
+title: Reliantiq CPU 95% alert - EC2AMAZ-AN6J2MJ
+description: Checks CPU utilization on EC2AMAZ-AN6J2MJ every 5 minutes and opens a Davis CUSTOM_ALERT problem when CPU is 95% or higher.
+isDeployed: true
+schemaVersion: 4
+trigger:
+  schedule:
+    isActive: true
+    timezone: UTC
+    trigger:
+      cron: "*/5 * * * *"
+      type: cron
+triggerType: Schedule
+type: STANDARD
+hourlyExecutionLimit: 1000
+tasks:
+  check_cpu_and_raise_problem:
+    action: dynatrace.automations:run-javascript
+    description: Query CPU for EC2AMAZ-AN6J2MJ and ingest a CUSTOM_ALERT when utilization is at least 95%.
+    input:
+      script: |-
+        import { queryExecutionClient } from "@dynatrace-sdk/client-query";
+        import { eventsClient, EventIngestEventType } from "@dynatrace-sdk/client-classic-environment-v2";
+
+        export default async function () {
+          const hostName = "EC2AMAZ-AN6J2MJ";
+          const hostId = "HOST-37D3FA06AC3D925C";
+          const threshold = 95;
+          const query = `timeseries cpu = avg(dt.host.cpu.usage), by:{dt.smartscape.host}, from:now()-5m
+        | fieldsAdd hostName = getNodeName(dt.smartscape.host), cpu = arrayAvg(cpu)
+        | filter hostName == "${hostName}"
+        | fields hostName, cpu`;
+
+          const response = await queryExecutionClient.queryExecute({
+            body: { query, requestTimeoutMilliseconds: 60000, fetchTimeoutSeconds: 60 }
+          });
+
+          const records = response.result?.records ?? [];
+          if (records.length === 0) {
+            console.log(`No CPU data returned for ${hostName}`);
+            return { hostName, hostId, threshold, alerted: false, reason: "no cpu data" };
+          }
+
+          const cpu = Number(records[0].cpu);
+          console.log(`CPU utilization for ${hostName}: ${cpu}%`);
+
+          if (!(cpu >= threshold)) {
+            return { hostName, hostId, cpu, threshold, alerted: false };
+          }
+
+          const event = await eventsClient.createEvent({
+            body: {
+              eventType: EventIngestEventType.CustomAlert,
+              title: `CPU utilization >= ${threshold}% on ${hostName}`,
+              timeout: 15,
+              entitySelector: `type(HOST),entityId("${hostId}")`,
+              properties: {
+                "dt.event.description": `CPU utilization on ${hostName} is ${cpu}%, which meets or exceeds the ${threshold}% threshold.`,
+                host: hostName,
+                cpu: String(cpu),
+                threshold: String(threshold)
+              }
+            }
+          });
+
+          return { hostName, hostId, cpu, threshold, alerted: true, event };
+        }
+      sdkMajorVersions:
+        '@dynatrace-sdk/adhoc-utils': "1"
+        '@dynatrace-sdk/app-environment': "1"
+        '@dynatrace-sdk/automation-utils': "2"
+        '@dynatrace-sdk/client-app-engine-edge-connect': "1"
+        '@dynatrace-sdk/client-app-engine-registry': "3"
+        '@dynatrace-sdk/client-automation': "8"
+        '@dynatrace-sdk/client-bucket-management': "3"
+        '@dynatrace-sdk/client-classic-environment-v1': "2"
+        '@dynatrace-sdk/client-classic-environment-v2': "8"
+        '@dynatrace-sdk/client-credential-vault': "1"
+        '@dynatrace-sdk/client-davis-analyzers': "1"
+        '@dynatrace-sdk/client-document': "1"
+        '@dynatrace-sdk/client-extensions-v2': "3"
+        '@dynatrace-sdk/client-filter-segment-management': "2"
+        '@dynatrace-sdk/client-hub': "2"
+        '@dynatrace-sdk/client-hub-catalog': "0"
+        '@dynatrace-sdk/client-iam': "1"
+        '@dynatrace-sdk/client-platform-management-service': "1"
+        '@dynatrace-sdk/client-query': "1"
+        '@dynatrace-sdk/client-resource-store': "1"
+        '@dynatrace-sdk/client-service-level-objectives': "1"
+        '@dynatrace-sdk/client-synthetic': "3"
+        '@dynatrace-sdk/error-handlers': "1"
+        '@dynatrace-sdk/http-client': "1"
+        '@dynatrace-sdk/shared-client-utils': "1"
+        '@dynatrace-sdk/shared-errors': "1"
+        '@dynatrace-sdk/units': "1"
+        '@dynatrace-sdk/user-preferences': "1"
+    name: check_cpu_and_raise_problem
+    position:
+      x: 0
+      "y": 1
